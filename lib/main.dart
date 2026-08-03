@@ -1,9 +1,8 @@
 import 'package:flutter/material.dart';
-
-import 'home_screen.dart';
+import 'main_screen.dart';
 
 void main() {
   runApp(
-    const MaterialApp(debugShowCheckedModeBanner: false, home: HomeScreen()),
+    const MaterialApp(debugShowCheckedModeBanner: false, home: MainScreen()),
   );
 }
